@@ -4,13 +4,15 @@ Not a plain transformers classifier: it is loaded via the `laya` package and ans
 "typed questions" about a state. Weights (~640 MB) are cached by huggingface_hub on first load.
 If loading hangs, set the env var USE_TF=0 (see model card).
 """
+import os
 import laya
 
 MODEL_ID = "convaiinnovations/laya-multilingual"
 
 
 def load_model():
-    return laya.load(MODEL_ID)
+    # LAYA_MODEL = optional local folder with the downloaded model (if the Hub download keeps failing)
+    return laya.load(os.environ.get("LAYA_MODEL", MODEL_ID))
 
 
 def intent_question(options: dict[str, str]) -> dict:

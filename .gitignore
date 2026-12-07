@@ -4,3 +4,8 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 .env
+data/processed/embeddings/parts/
+data/processed/embeddings_test/
+# per-layer vectors are big (~24 MB each); recreate with: python src/extract_embeddings.py
+data/processed/embeddings/layer_*.npy
+data/processed/embeddings/head.npy
