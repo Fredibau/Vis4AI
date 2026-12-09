@@ -13,13 +13,13 @@
             "first_name": "Benjamin",
             "last_name": "Levi",
             "email": "Binyaminlevi674@gmail.com",
-            "github_user": "TODO"
+            "github_user": "binyaminlevi"
         },
         {
             "student_id": "k12522555",
             "first_name": "Dominika",
             "last_name": "Ignatowicz",
-            "email": "TODO",
+            "email": "domi.ignatowicz@gmail.com",
             "github_user": "domignat"
         },
         {
@@ -27,7 +27,7 @@
             "first_name": "Max",
             "last_name": "Schubert",
             "email": "max.schubert1@gmx.at",
-            "github_user": "TODO"
+            "github_user": "crmas"
         }
     ]
 }
