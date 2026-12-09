@@ -4,7 +4,7 @@ Pair A (AI-aided): [notebook](pair_A_ai/phase1_initial_vis.ipynb), [AI record](.
 
 ## Findings unique to each pair
 
-- **A only:** Three intents (`calendar_query`, `calendar_set`, `email_query`) break down in every language, English included, which points to a task-level issue rather than a language-level one. Accuracy drops steadily from language to language with no obvious weak group; Japanese stands out as clearly the strongest non-English language. Script correlates with accuracy but doesn't account for it. `qa_factoid` acts as a catch-all label that incorrect predictions land in.
+- **A only:** Three intents (`calendar_query`, `calendar_set`, `email_query`) break down in every language, English included, which points to a task-level issue rather than a language-level one. Accuracy drops steadily from language to language with no obvious weak group; Japanese stands out as clearly the strongest non-English language. Script correlates with accuracy but doesn't account for it. `qa_factoid` acts as a catch-all label that incorrect predictions land in. *(Added after the midpoint:)* Hierarchical clustering splits the weak languages into two groups that fail on different intents. For one group (bn, is, sq, ta, ur), `play_podcasts` accuracy depends on whether the English word "podcast" survives translation.
 - **B only:** Confidence and calibration (A never examined confidence, even though it's central to our main question), consistency of predictions across translations, and specific example utterances (English versus German).
 - **Shared:** `calendar_remove` is heavily language-dependent, and `qa_factoid` is a frequent incorrect prediction.
 
